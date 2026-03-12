@@ -1,0 +1,414 @@
+ONCVPSP  (Optimized Norm-Conservinng Vanderbilt PSeudopotential)
+relativistic version 4.0.1 03/01/2019
+
+
+While it is not required under the terms of the GNU GPL, it is
+suggested that you cite D. R. Hamann, Phys. Rev. B 88, 085117 (2013)
+in any publication utilizing these pseudopotentials.
+
+
+LXC   Exchange
+LXC     Perdew, Burke & Ernzerhof SOL (GGA)
+LXC   Correlation
+LXC     Perdew, Burke & Ernzerhof SOL (GGA)
+
+# ATOM AND REFERENCE CONFIGURATION
+# atsym  z   nc   nv     iexc    psfile
+  Gd 64.00    9    5 -116133      both
+#
+#   n    l    f        energy (Ha)
+    1    0    2.00    -1.8386126D+03
+    2    0    2.00    -3.0343637D+02
+    2    1    6.00    -2.6258148D+02    -2.8813837D+02
+    3    0    2.00    -6.7260369D+01
+    3    1    6.00    -5.5390508D+01    -6.0632129D+01
+    3    2   10.00    -4.2799769D+01    -4.3942080D+01
+    4    0    2.00    -1.3538880D+01
+    4    1    6.00    -9.7903674D+00    -1.0959521D+01
+    4    2   10.00    -5.3296510D+00    -5.5410270D+00
+    5    0    2.00    -1.8257686D+00
+    5    1    6.00    -9.5468094D-01    -1.1153369D+00
+    5    2    1.00    -9.0006449D-02    -9.9887306D-02
+    6    0    2.00    -1.5246768D-01
+    4    3    7.00    -3.0808454D-01    -3.3587375D-01
+#
+# PSEUDOPOTENTIAL AND OPTIMIZATION
+# lmax
+    3
+#
+#   l,   rc,      ep,       ncon, nbas, qcut
+    0   2.00000   0.00000    4    8   7.00000
+    1   1.60000   0.00000    4    8   8.80000
+    2   1.90000   0.00000    4    8  11.00000
+    3   1.60000   0.00000    4    8  15.00000
+#
+# LOCAL POTENTIAL
+# lloc, lpopt,  rc(5),   dvloc0
+    4    5   1.60000      2.00000
+#
+# VANDERBILT-KLEINMAN-BYLANDER PROJECTORs
+# l, nproj, debl
+    0    2   1.00000
+    1    2   1.00000
+    2    2   1.00000
+    3    2   1.00000
+#
+# MODEL CORE CHARGE
+# icmod, fcfact, rcfact
+    3  44.00000   1.00000
+#
+# LOG DERIVATIVE ANALYSIS
+# epsh1, epsh2, depsh
+  -12.00   12.00    0.02
+#
+# OUTPUT GRID
+# rlmax, drl
+  6.0000  0.0100
+#
+# TEST CONFIGURATIONS
+# ncnf
+    0
+# nvcnf
+#   n    l    f
+
+
+Reference configufation results
+  iterations    33
+  all-electron total energy (Ha)   -1.12762433D+04
+
+Begin loop to  construct optimized pseudo wave functions
+and semi-local pseudopoentials for all angular momenta
+
+Calculating optimized projector #   1
+
+ for l=   0
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+        0.24362190    0.24362190   -4.81D-14
+       -0.46393118   -0.46393118    4.44D-16
+        0.79158396    0.79158396   -1.07D-14
+       -0.94044817   -0.94044817    3.22D-14
+
+    Fraction of norm inside rc  0.922294
+    Optimizing pswf for qcut=   7.00 a_B^-1,  ecut=  24.53 Ha
+    q_infinity defining residual KE= 20.00  (E_inf=  200.0 Ha)
+    Residual kinetic energy error=  1.20D-07 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  0.75689684  r-space=  0.75689685  ratio=  0.99999999
+    Potential consistency test at r_c
+    "vpsp"= -1.15165112  vae= -1.15167580  difference= -2.47D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211       11.94
+         0.00100     0.02721       15.59
+         0.00010     0.00272       18.49
+         0.00001     0.00027       20.84
+
+Calculating optimized projector #   2
+
+ for l=   0
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+        0.12452701    0.12452701   -5.23D-14
+        0.20935800    0.20935800    1.61D-15
+       -0.45786544   -0.45786544    1.00D-14
+        0.50414521    0.50414521    2.94D-13
+       -0.13038319   -0.13038319    2.78D-17
+
+    Fraction of norm inside rc  0.048509
+    Optimizing pswf for qcut=   7.00 a_B^-1,  ecut=  24.53 Ha
+    q_infinity defining residual KE= 20.52  (E_inf=  210.5 Ha)
+    Residual kinetic energy error=  9.99D-08 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  0.26255805  r-space=  0.26255813  ratio=  0.99999967
+    Potential consistency test at r_c
+    "vpsp"= -1.15173485  vae= -1.15167580  difference=  5.90D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211        8.92
+         0.00100     0.02721       13.65
+         0.00010     0.00272       17.31
+         0.00001     0.00027       20.15
+
+   Wellstate for l =  1  n =  6 kap= -2
+     eigenvalue =   0.0453
+     asymptotic potential =   0.5453
+     half-point radius =  7.2003
+
+Calculating optimized projector #   1
+
+ for l=   1
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+        0.53931340    0.53931340   -1.59D-13
+       -0.58898495   -0.58898495   -2.21D-14
+        0.03036026    0.03036026   -3.31D-14
+        3.02110573    3.02110573    1.48D-12
+
+    Fraction of norm inside rc  0.557959
+    Optimizing pswf for qcut=   8.79 a_B^-1,  ecut=  38.64 Ha
+    q_infinity defining residual KE= 23.46  (E_inf=  275.2 Ha)
+    Residual kinetic energy error=  5.18D-08 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  1.17547466  r-space=  1.17547466  ratio=  1.00000000
+    Potential consistency test at r_c
+    "vpsp"= -1.99454357  vae= -1.99458397  difference= -4.04D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211       17.04
+         0.00100     0.02721       23.16
+         0.00010     0.00272       28.30
+         0.00001     0.00027       32.06
+
+Calculating optimized projector #   2
+
+ for l=   1
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+       -0.10757684   -0.10757684    1.22D-13
+        0.36441627    0.36441627    1.17D-14
+       -0.09847586   -0.09847586    1.27D-13
+       -1.34685152   -1.34685152    1.78D-12
+       -0.17159987   -0.17159987   -1.11D-16
+
+    Fraction of norm inside rc  0.054277
+    Optimizing pswf for qcut=   8.79 a_B^-1,  ecut=  38.64 Ha
+    q_infinity defining residual KE= 27.36  (E_inf=  374.3 Ha)
+    Residual kinetic energy error=  1.72D-07 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  0.38222504  r-space=  0.38222504  ratio=  0.99999999
+    Potential consistency test at r_c
+    "vpsp"= -1.99453297  vae= -1.99458397  difference= -5.10D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211       10.38
+         0.00100     0.02721       18.29
+         0.00010     0.00272       23.62
+         0.00001     0.00027       27.75
+
+   Wellstate for l =  1  n =  6 kap=  1
+     eigenvalue =  -0.1153
+
+Calculating optimized projector #   1
+
+ for l=   1
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+        0.52884315    0.52884315    1.33D-14
+       -0.67077877   -0.67077877   -9.21D-15
+        0.31575378    0.31575378    3.26D-13
+        2.44020730    2.44020730    1.08D-12
+
+    Fraction of norm inside rc  0.630379
+    Optimizing pswf for qcut=   8.79 a_B^-1,  ecut=  38.64 Ha
+    q_infinity defining residual KE= 23.48  (E_inf=  275.7 Ha)
+    Residual kinetic energy error=  2.25D-07 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  1.31888071  r-space=  1.31888071  ratio=  1.00000000
+    Potential consistency test at r_c
+    "vpsp"= -1.99460362  vae= -1.99458397  difference=  1.97D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211       18.41
+         0.00100     0.02721       24.74
+         0.00010     0.00272       29.67
+         0.00001     0.00027       33.36
+
+Calculating optimized projector #   2
+
+ for l=   1
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+       -0.07515405   -0.07515405   -8.49D-14
+        0.38936956    0.38936956   -5.33D-15
+       -0.23965892   -0.23965892   -5.50D-14
+       -1.05352969   -1.05352969   -7.49D-13
+       -0.17563262   -0.17563262   -2.78D-17
+
+    Fraction of norm inside rc  0.051324
+    Optimizing pswf for qcut=   8.79 a_B^-1,  ecut=  38.64 Ha
+    q_infinity defining residual KE= 27.38  (E_inf=  374.8 Ha)
+    Residual kinetic energy error=  6.14D-08 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  0.39804638  r-space=  0.39804638  ratio=  0.99999999
+    Potential consistency test at r_c
+    "vpsp"= -1.99453384  vae= -1.99458397  difference= -5.01D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211       11.00
+         0.00100     0.02721       19.97
+         0.00010     0.00272       25.83
+         0.00001     0.00027       30.43
+
+   Wellstate for l =  2  n =  6 kap= -3
+     eigenvalue =   0.9100
+     asymptotic potential =   1.4100
+     half-point radius =  3.9318
+
+Calculating optimized projector #   1
+
+ for l=   2
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+        0.32116162    0.32116162   -2.64D-13
+       -0.15071698   -0.15071698    1.61D-14
+       -0.09040764   -0.09040764    4.57D-14
+        0.67001332    0.67001332    7.58D-13
+
+    Fraction of norm inside rc  0.257254
+    Optimizing pswf for qcut=  11.01 a_B^-1,  ecut=  60.61 Ha
+    q_infinity defining residual KE= 21.22  (E_inf=  225.1 Ha)
+    Residual kinetic energy error=  1.23D-09 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  0.83917898  r-space=  0.83917898  ratio=  1.00000000
+    Potential consistency test at r_c
+    "vpsp"= -1.29893969  vae= -1.29893518  difference=  4.51D-06
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211        5.89
+         0.00100     0.02721       18.21
+         0.00010     0.00272       30.84
+         0.00001     0.00027       39.64
+
+Calculating optimized projector #   2
+
+ for l=   2
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+       -0.16201281   -0.16201281    5.11D-13
+        0.45966837    0.45966837   -1.04D-14
+       -0.03209938   -0.03209938   -2.17D-13
+       -1.26221997   -1.26221997   -1.77D-12
+       -0.22463745   -0.22463745    5.55D-17
+
+    Fraction of norm inside rc  0.207454
+    Optimizing pswf for qcut=  11.01 a_B^-1,  ecut=  60.61 Ha
+    q_infinity defining residual KE= 24.52  (E_inf=  300.6 Ha)
+    Residual kinetic energy error=  1.33D-09 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  1.16195378  r-space=  1.16195378  ratio=  1.00000000
+    Potential consistency test at r_c
+    "vpsp"= -1.29897697  vae= -1.29893518  difference=  4.18D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211        6.72
+         0.00100     0.02721        9.55
+         0.00010     0.00272       18.89
+         0.00001     0.00027       23.51
+
+   Wellstate for l =  2  n =  6 kap=  2
+     eigenvalue =   0.9001
+
+Calculating optimized projector #   1
+
+ for l=   2
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+        0.32934580    0.32934580    4.17D-13
+       -0.16686737   -0.16686737   -1.61D-15
+       -0.07335058   -0.07335058   -7.92D-14
+        0.66638679    0.66638679    7.93D-13
+
+    Fraction of norm inside rc  0.280415
+    Optimizing pswf for qcut=  11.01 a_B^-1,  ecut=  60.61 Ha
+    q_infinity defining residual KE= 21.22  (E_inf=  225.1 Ha)
+    Residual kinetic energy error=  1.39D-09 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  0.89520250  r-space=  0.89520250  ratio=  1.00000000
+    Potential consistency test at r_c
+    "vpsp"= -1.29899761  vae= -1.29893518  difference=  6.24D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211        6.24
+         0.00100     0.02721       21.14
+         0.00010     0.00272       32.50
+         0.00001     0.00027       40.69
+
+Calculating optimized projector #   2
+
+ for l=   2
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+       -0.15342437   -0.15342437    2.14D-13
+        0.46692947    0.46692947   -1.78D-15
+       -0.06712570   -0.06712570    1.09D-13
+       -1.21628025   -1.21628025    2.49D-12
+       -0.23414961   -0.23414961   -1.39D-16
+
+    Fraction of norm inside rc  0.207506
+    Optimizing pswf for qcut=  11.01 a_B^-1,  ecut=  60.61 Ha
+    q_infinity defining residual KE= 24.52  (E_inf=  300.6 Ha)
+    Residual kinetic energy error=  1.33D-09 Ha
+
+    Total kinetic energy consistency test
+      Fourier integration compared to d^2/dr^2 integral
+      Fourier  1.17777190  r-space=  1.17777190  ratio=  1.00000000
+    Potential consistency test at r_c
+    "vpsp"= -1.29903032  vae= -1.29893518  difference=  9.51D-05
+
+    Energy error per electron        Cutoff
+         Ha          eV             Ha
+         0.01000     0.27211        7.04
+         0.00100     0.02721       15.24
+         0.00010     0.00272       23.98
+         0.00001     0.00027       30.72
+
+   Wellstate for l =  3  n =  5 kap= -4
+     eigenvalue =   0.6919
+     asymptotic potential =   1.1919
+     half-point radius =  4.2946
+
+Calculating optimized projector #   1
+
+ for l=   3
+
+    Constraint consistency test
+      pswf0 val/der aewf val/der     diff
+        0.25825758    0.25825758    6.25D-13
+       -0.45130933   -0.45130933   -1.15D-14
+        0.89309664    0.89309664    3.24D-14
+       -1.97280347   -1.97280347    1.15D-12
+
+    Fraction of norm inside rc  0.920937
+    Optimizing pswf for qcut=  15.00 a_B^-1,  ecut= 112.50 Ha
+    q_infinity defining residual KE= 27.14  (E_inf=  368.3 Ha)
+    Residual kinetic energy error=  3.32D-07 Ha
+ ERROR pspot:  first pseudo wave function has node,          program will stop
+ ERROR pspot: try changing psp parameters for this l
